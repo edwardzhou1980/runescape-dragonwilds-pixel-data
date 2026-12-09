@@ -1,0 +1,25 @@
+{
+  "name": "runescape-dragonwilds-pixel-data",
+  "version": "1.0.0",
+  "description": "Complete pixel-perfect database of all items, NPCs, and sprites for RuneScape: Dragonwilds - ideal for game development",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "runescape",
+    "dragonwilds",
+    "game-data",
+    "sprites",
+    "pixel-perfect",
+    "nsfw",
+    "adult-game"
+  ],
+  "author": "Dragonwilds Guide",
+  "license": "MIT",
+  "homepage": "https://dragonwildsguide.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edwardzhou1980/runescape-dragonwilds-pixel-data.git"
+  }
+}
